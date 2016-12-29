@@ -20,7 +20,7 @@ Constructs a `Player` given a unique identifier of your opponent.
 
     virtual Action Player::fight() = 0
 
-Invoked when an action is required from player, this method requires a return type of `Player::Action`.
+Invoked when an action is required from player, this method requires a return type of `Player::Action`. This method is a pure virtual function and must be inherited and implemented by its derived class.
 
     virtual void perceive(Action action)
 
