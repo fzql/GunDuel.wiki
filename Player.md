@@ -4,11 +4,11 @@ Player is an abstract base class.
 
     enum Player::Action { LOAD, BULLET, PLASMA, METAL, THERMAL };
 
-Five basic actions that can be passed around as function parameters. When converted to integer, LOAD = 0, BULLET = 1, so on and so forth.
+Five basic actions that can be passed around as function parameters. When converted to integer, `LOAD = 0`, `BULLET = 1`, so on and so forth.
 
     enum Player::Result { DRAW, WIN, LOSS };
 
-Three possible results of a duel. When converted to integer, DRAW = 0, WIN = 1, LOSS = 2.
+Three possible results of a duel. When converted to integer, `DRAW = 0`, `WIN = 1`, `LOSS = 2`.
 
 # Constructor
 
@@ -20,7 +20,9 @@ Constructs a `Player` given a unique identifier of your opponent.
 
     virtual Action Player::fight() = 0
 
-Invoked when an action is required from player, this method requires a return type of `Player::Action`. This method is a pure virtual function and must be inherited and implemented by its derived class.
+This method is a pure virtual function and must be inherited and implemented by its derived class.
+
+Invoked when an action is required from player, this method requires a return type of `Player::Action`. 
 
     virtual void perceive(Action action)
 
